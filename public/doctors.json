@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Aisha Kapoor",
+    "specialization": "Cardiologist",
+    "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face",
+    "available": true,
+    "bio": "Specialist in heart-related diseases with 10+ years experience."
+  },
+  {
+    "id": 2,
+    "name": "Dr. Ravi Kumar",
+    "specialization": "Dermatologist",
+    "image": "https://via.placeholder.com/80",
+    "available": false,
+    "bio": "Experienced in treating skin-related issues."
+  },
+  {
+    "id": 3,
+    "name": "Dr. Sarah Johnson",
+    "specialization": "Cardiologist",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face",
+     "available": true,
+    "bio": "Dr. Sarah Johnson is a board-certified cardiologist with over 12 years of experience in treating heart conditions. She specializes in preventive cardiology and minimally invasive procedures." 
+  },
+  {
+    "id": 4,
+    "name": "Dr. Michael Chen",
+    "specialization": "Pediatrician",
+    "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face",
+    "available": true,
+    "bio": "Dr. Michael Chen is a dedicated pediatrician who has been caring for children for 8 years. He has a gentle approach and specializes in child development and preventive care."
+  },
+  {
+    "id": 5,
+    "name": "Dr. Ravi Kumar",
+    "specialization": "Dermatologist",
+    "image": "https://via.placeholder.com/80",
+    "available": false,
+    "bio": "Experienced in treating skin-related issues."
+  },
+  {
+    "id": 6,
+    "name": "Dr. Sarah Johnson",
+    "specialization": "Cardiologist",
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face",
+     "available": true,
+    "bio": "Dr. Sarah Johnson is a board-certified cardiologist with over 12 years of experience in treating heart conditions. She specializes in preventive cardiology and minimally invasive procedures." 
+  },
+  {
+    "id": 7,
+    "name": "Dr. Michael Chen",
+    "specialization": "Pediatrician",
+    "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face",
+    "available": true,
+    "bio": "Dr. Michael Chen is a dedicated pediatrician who has been caring for children for 8 years. He has a gentle approach and specializes in child development and preventive care."
+  }
+  
+]
